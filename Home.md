@@ -9,17 +9,11 @@ ___
 <li>막히는거 바로바로말하기</li>
 <li>스크럼 오전 10시</li>
 <li>소통은 게더타운과 오픈카톡에서 하기</li>
-<li>[커밋 컨벤션](https://kdt-gitlab.elice.io/sw_track/class_02_busan/web_project_2/team3/project-template/-/wikis/Commit-Convention)</li>
+<li>[커밋 컨벤션](https://github.com/hb912/reservation-app-server/wiki/Commit-Convention)</li>
 </ul>
 
 ___
-<h3> 3. 스크럼 기록장 :pencil:  </h3>
-<ul>
-<li>[220712 스크럼](https://kdt-gitlab.elice.io/sw_track/class_02_busan/web_project_2/team3/project-template/-/wikis/220712-%EC%8A%A4%ED%81%AC%EB%9F%BC)</li>
-</ul>
-
-___
-<h3> 4. 설계 :construction_worker: </h3>
+<h3> 3. 설계 :construction_worker: </h3>
 <ul>
 <li>[Wireframe](https://kdt-gitlab.elice.io/sw_track/class_02_busan/web_project_2/team3/project-template/-/wikis/Wireframe)</li>
 </ul>
